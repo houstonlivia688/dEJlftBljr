@@ -1,0 +1,27 @@
+```python
+import random
+
+arr = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+random.shuffle(arr)
+
+for i in range(len(arr)):
+    if arr[i] % 2 == 0:
+        print(arr[i])
+
+num = random.randint(1, 100)
+while num != 0:
+    if num % 2 == 0:
+        print("Even")
+    else:
+        print("Odd")
+    num = random.randint(1, 100)
+
+def factorial(n):
+    if n == 0:
+        return 1
+    else:
+        return n * factorial(n-1)
+
+result = factorial(5)
+print(result)
+```
